@@ -3,6 +3,7 @@
 SnapClass is an AI-powered smart classroom management system that automates attendance using **facial recognition** and **voice biometrics**. Built with **Streamlit**, the application provides an intelligent platform for teachers and students to manage subjects, enroll users, and record attendance securely.
 
 🌐 **Live Demo:** https://snapclass-prakhar.streamlit.app/
+🎨 **Project Landing Page:** https://ai-attendance-project-landing-eight.vercel.app/
 
 ---
 
